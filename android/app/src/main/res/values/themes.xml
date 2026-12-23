@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RustTavern" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:windowAnimationStyle">@style/RustTavernWindowAnimation</item>
+    </style>
+
+    <style name="RustTavernWindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/ios_slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/ios_hold</item>
+        <item name="android:activityCloseEnterAnimation">@anim/ios_hold</item>
+        <item name="android:activityCloseExitAnimation">@anim/ios_slide_out_right</item>
+    </style>
+</resources>

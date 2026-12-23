@@ -1,0 +1,18 @@
+[package]
+name = "rt-prompt"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rt_prompt"
+path = "src/lib.rs"
+
+[dependencies]
+rt-core = { path = "../core" }
+rt-tokenizer = { path = "../tokenizer" }
+rt-worldbook = { path = "../worldbook" }
+rt-preset = { path = "../preset" }
+rt-regex-engine = { path = "../regex_engine" }
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "rt-worldbook"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rt_worldbook"
+path = "src/lib.rs"
+
+[dependencies]
+rt-core = { path = "../core" }
+rt-tokenizer = { path = "../tokenizer" }
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "rt-regex-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rt_regex_engine"
+path = "src/lib.rs"
+
+[dependencies]
+rt-core = { path = "../core" }
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true

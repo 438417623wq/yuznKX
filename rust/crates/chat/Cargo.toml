@@ -1,0 +1,24 @@
+[package]
+name = "rt-chat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rt_chat"
+path = "src/lib.rs"
+
+[dependencies]
+rt-core = { path = "../core" }
+rt-storage = { path = "../storage" }
+rt-prompt = { path = "../prompt" }
+rt-worldbook = { path = "../worldbook" }
+rt-preset = { path = "../preset" }
+rt-character = { path = "../character" }
+rt-regex-engine = { path = "../regex_engine" }
+rt-network = { path = "../network" }
+rt-tokenizer = { path = "../tokenizer" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true

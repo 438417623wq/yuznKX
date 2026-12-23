@@ -1,0 +1,27 @@
+[package]
+name = "rt-android-jni"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rusttavern"
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+jni.workspace = true
+rt-core = { path = "../core" }
+rt-storage = { path = "../storage" }
+rt-chat = { path = "../chat" }
+rt-character = { path = "../character" }
+rt-preset = { path = "../preset" }
+rt-worldbook = { path = "../worldbook" }
+rt-prompt = { path = "../prompt" }
+rt-network = { path = "../network" }
+rt-regex-engine = { path = "../regex_engine" }
+rt-tokenizer = { path = "../tokenizer" }
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+tokio.workspace = true
